@@ -1,5 +1,18 @@
 # Sport Sync 同步程序是过渡DailySync 作者还未推出Web版本而开发，[DailySync](https://github.com/gooin)作者推出新项目后大力推荐大家使用DailySync作者推出的新项目而非本项目（由于Github Action政策本项目很大概率会被Ban😁😁）
 
+## 软件工程竞技场榜单
+
+Sport Sync 参与 [Software Engineering Arena](https://github.com/Software-Engineering-Arena) 组织下的AI编码助手真实世界评测：
+
+- [SWE-Chatbot-Arena](https://github.com/Software-Engineering-Arena/SWE-Chatbot-Arena) - Compare chatbots pairwise via multi‑round evaluations for SE tasks.
+- [SWE-Model-Arena](https://github.com/Software-Engineering-Arena/SWE-Model-Arena) - Compare tool-calling models pairwise via multi‑round evaluations for SE tasks.
+- [SWE-Agent-Arena](https://github.com/Software-Engineering-Arena/SWE-Agent-Arena) - Compare agents pairwise via multi‑round evaluations for SE tasks.
+- [SWE-PR](https://github.com/Software-Engineering-Arena/SWE-PR) - Track Al coding assistants by GitHub pull requests
+- [SWE-Issue](https://github.com/Software-Engineering-Arena/SWE-Issue) - Track Al coding assistants by GitHub issues
+- [SWE-Release](https://github.com/Software-Engineering-Arena/SWE-Release) - Track Al coding assistants by releases
+- [SWE-Wiki](https://github.com/Software-Engineering-Arena/SWE-Wiki) - Track Al coding assistants by wikis
+- [SWE-Team](https://github.com/Software-Engineering-Arena/SWE-Team) - Track Al coding assistants by team management
+
 ## Feature
 - Garmin双向同步（国区->国际区）（国际区->国区）（国区->国区）（国际区->国际区）
 - Garmin同步时坚果云异地备份运动数据 （**可支持不使用坚果云保存简化配置**）
